@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ModaViva | Ropa y Accesorios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="ModaViva inicio">
+        <svg class="logo-svg" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M10 4 L6 10 L10 12 L10 28 L22 28 L22 12 L26 10 L22 4 L19 6 L13 6 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">ModaViva</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Buscar ropa..." aria-label="Buscar productos" />
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="all">Todas las categorías</option>
+          <option value="camisetas">Camisetas</option>
+          <option value="pantalones">Pantalones</option>
+          <option value="chaquetas">Chaquetas</option>
+          <option value="calzado">Calzado</option>
+          <option value="accesorios">Accesorios</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Estilo que te define</h1>
+      <p>Moda contemporánea y accesorios para cada ocasión.</p>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <h2 class="section-title">Catálogo de productos</h2>
+      <div class="product-grid">
+        <article class="product-card" data-sku="ROP-001" data-category="camisetas">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/d946ef?text=Camiseta" alt="Camiseta algodón" />
+          <span class="product-sku">ROP-001</span>
+          <h2 class="product-name">Camiseta Básica Algodón</h2>
+          <span class="product-category">Camisetas</span>
+          <span class="product-price" data-price="14.99">$14.99</span>
+          <span class="product-stock">Disponible (60 unidades)</span>
+          <p class="product-description">Camiseta de algodón 100% de corte regular, disponible en varios colores.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-002" data-category="pantalones">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/8b5cf6?text=Jeans" alt="Jeans" />
+          <span class="product-sku">ROP-002</span>
+          <h2 class="product-name">Jeans Slim Fit</h2>
+          <span class="product-category">Pantalones</span>
+          <span class="product-price" data-price="49.99">$49.99</span>
+          <span class="product-stock">Disponible (35 unidades)</span>
+          <p class="product-description">Pantalón vaquero de corte slim con elastano para mayor comodidad.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-003" data-category="chaquetas">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/d946ef?text=Chaqueta" alt="Chaqueta" />
+          <span class="product-sku">ROP-003</span>
+          <h2 class="product-name">Chaqueta Bomber Ligera</h2>
+          <span class="product-category">Chaquetas</span>
+          <span class="product-price" data-price="89.00">$ 89.00</span>
+          <span class="product-stock">Pocas unidades (5)</span>
+          <p class="product-description">Chaqueta estilo bomber con forro interior y cierre metálico. Ideal para entretiempo.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-004" data-category="calzado">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/8b5cf6?text=Zapatillas" alt="Zapatillas casual" />
+          <span class="product-sku">ROP-004</span>
+          <h2 class="product-name">Zapatillas Urbanas Casual</h2>
+          <span class="product-category">Calzado</span>
+          <span class="product-price" data-price="69.99">$69.99</span>
+          <span class="product-stock">Disponible (24 unidades)</span>
+          <p class="product-description">Zapatillas de estilo urbano con suela de goma y upper de cuero sintético.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-005" data-category="camisetas">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/d946ef?text=Vestido" alt="Vestido" />
+          <span class="product-sku">ROP-005</span>
+          <h2 class="product-name">Vestido Midi Floral</h2>
+          <span class="product-category">Vestidos</span>
+          <span class="product-price" data-price="59.00">$59.00</span>
+          <span class="product-stock">Disponible (18 unidades)</span>
+          <p class="product-description">Vestido midi con estampado floral, cintura ajustable y falda fluida.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-006" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/8b5cf6?text=Gorra" alt="Gorra" />
+          <span class="product-sku">ROP-006</span>
+          <h2 class="product-name">Gorra Ajustable Unisex</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="12.50">$12.50</span>
+          <span class="product-stock">Disponible (50 unidades)</span>
+          <p class="product-description">Gorra de algodón con visera curva y cierre ajustable en la parte trasera.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-007" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/d946ef?text=Bufanda" alt="Bufanda" />
+          <span class="product-sku">ROP-007</span>
+          <h2 class="product-name">Bufanda de Lana Suave</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="16.99">€ 16,99</span>
+          <span class="product-stock">Disponible (27 unidades)</span>
+          <p class="product-description">Bufanda tejida en lana merino, cálida y ligera para el invierno.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-008" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/8b5cf6?text=Cinturon" alt="Cinturón" />
+          <span class="product-sku">ROP-008</span>
+          <h2 class="product-name">Cinturón de Cuero Clásico</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="24.00">$24.00</span>
+          <span class="product-stock">Disponible (20 unidades)</span>
+          <p class="product-description">Cinturón de cuero genuino con hebilla metálica y varios tamaños.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-009" data-category="accesorios">
+          <div class="product-badge badge-out">Agotado</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/d946ef?text=Calcetines" alt="Calcetines" />
+          <span class="product-sku">ROP-009</span>
+          <h2 class="product-name">Pack de Calcetines 5 Pares</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="8.99">$8.99</span>
+          <span class="product-stock">Agotado (0 unidades)</span>
+          <p class="product-description">Pack de calcetines de algodón transpirable en colores surtidos.</p>
+          <button class="btn-add" disabled>Agotado</button>
+        </article>
+
+        <article class="product-card" data-sku="ROP-010" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/fff/8b5cf6?text=Mochila" alt="Mochila urbana" />
+          <span class="product-sku">ROP-010</span>
+          <h2 class="product-name">Mochila Urbana Minimalista</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="39.99">$39.99</span>
+          <span class="product-stock">Disponible (15 unidades)</span>
+          <p class="product-description">Mochila para laptop de 15" con diseño minimalista y compartimentos internos.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-inner">
+      <div>
+        <h3>ModaViva</h3>
+        <p>Moda y accesorios.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: hola@modaviva.example</p>
+        <p>Tel: +591 70000005</p>
+      </div>
+      <div>
+        <p>&copy; 2026 ModaViva. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
