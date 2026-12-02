@@ -2,7 +2,6 @@
   const searchInput = document.getElementById('searchInput');
   const categoryFilter = document.getElementById('categoryFilter');
   const cards = Array.from(document.querySelectorAll('.product-card'));
-
   function applyFilters() {
     const q = (searchInput.value || '').toLowerCase().trim();
     const cat = categoryFilter.value;
@@ -16,7 +15,6 @@
       card.style.display = (matchText && matchCat) ? '' : 'none';
     });
   }
-
   searchInput?.addEventListener('input', applyFilters);
   categoryFilter?.addEventListener('change', applyFilters);
 })();
